@@ -121,7 +121,7 @@ ul.talks li { margin-bottom: 6px; }
 .pub-links a:hover { background: #a51c30; color: #fff; border-color: #a51c30; position: relative; z-index: 1; }
 .pub-links .soon { color: #aaa; cursor: default; }
 p.pub-desc { font-size: 15px; color: #333; margin: 0; line-height: 1.45; }
-@media (max-width: 700px) {
-  .publication { flex-direction: column; }
-  .pub-thumb { width: 100%; min-width: 0; }
+@media (max-width: 900px) {
+  .publication { gap: 12px; }
+  .pub-thumb { width: 45%; min-width: 0; flex: 0 0 45%; }
 }
