@@ -105,23 +105,17 @@ td.edu-logo img { width: 100px; height: 100px; object-fit: contain; display: blo
 ul.talks { padding-left: 20px; margin-top: 12px; line-height: 1.5; }
 ul.talks li { margin-bottom: 6px; }
 
-/* Publication cards (layout after tonychy.com) */
-.publication { display: flex; gap: 20px; align-items: flex-start; padding: 6px 0 20px; border-bottom: 1px solid #eee; }
-.pub-thumb { width: 380px; min-width: 380px; background: #f5f5f5; border: 1px solid #e0e0e0; line-height: 0; }
-.pub-thumb img { width: 100%; height: auto; display: block; }
-.pub-info { flex: 1; min-width: 0; }
-.pub-venue-badge { display: inline-block; font-size: 12px; font-weight: 700; color: #fff; background: #333; padding: 2px 8px; letter-spacing: 0.3px; text-transform: uppercase; margin-bottom: 6px; }
-.pub-title { font-weight: 700; color: #111; font-size: 17px; line-height: 1.35; margin-bottom: 6px; }
-.pub-authors { font-size: 15px; color: #555; line-height: 1.45; margin-bottom: 10px; }
-.pub-authors a { font-size: 15px; }
-.pub-authors .me { font-weight: 700; color: #111; }
-.pub-authors .pub-note { display: block; font-size: 13px; color: #888; font-style: italic; margin-top: 2px; }
-.pub-links { display: flex; flex-wrap: wrap; margin-bottom: 10px; }
-.pub-links a, .pub-links .soon { font-size: 13px; font-weight: 600; color: #333; padding: 4px 12px; border: 1px solid #ccc; text-transform: uppercase; letter-spacing: 0.5px; margin-right: -1px; margin-bottom: -1px; text-decoration: none; transition: 0.2s; }
-.pub-links a:hover { background: #a51c30; color: #fff; border-color: #a51c30; position: relative; z-index: 1; }
-.pub-links .soon { color: #aaa; cursor: default; }
-p.pub-desc { font-size: 15px; color: #333; margin: 0; line-height: 1.45; }
+/* Publication row: teaser on the left, text on the right */
+td.teaser-cell { width: 380px; min-width: 380px; }
+td.teaser-cell img { width: 100%; max-width: 380px; height: auto; border-radius: 4px; }
+td.pub-text { padding-left: 24px !important; line-height: 1.45; }
+td.pub-text .title, td.pub-text .authors, td.pub-text .links, td.pub-text .venue { margin-bottom: 6px; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 @media (max-width: 900px) {
-  .publication { gap: 12px; }
-  .pub-thumb { width: 45%; min-width: 0; flex: 0 0 45%; }
+  td.teaser-cell { width: 45% !important; min-width: 0; }
+  td.pub-text { padding-left: 12px !important; }
+}
+@media (max-width: 700px) {
+  td.teaser-cell { padding: 10px 0 !important; }
+  td.pub-text, td.pub-text p, td.pub-text a, td.pub-text div { font-size: 13px !important; }
 }
