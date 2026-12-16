@@ -106,8 +106,8 @@ ul.talks { padding-left: 20px; margin-top: 12px; line-height: 1.5; }
 ul.talks li { margin-bottom: 6px; }
 
 /* Publication row: teaser on the left, text on the right */
-td.teaser-cell { width: 470px; min-width: 470px; }
-td.teaser-cell img { width: 100%; max-width: 470px; height: auto; border: 0; border-radius: 0; background: none; box-shadow: none; display: block; }
+td.teaser-cell { width: 420px; min-width: 420px; }
+td.teaser-cell img { width: 100%; max-width: 420px; height: auto; border: 0; border-radius: 0; background: none; box-shadow: none; display: block; }
 td.pub-text { padding-left: 24px !important; line-height: 1.45; }
 td.pub-text .title, td.pub-text .authors, td.pub-text .links, td.pub-text .venue { margin-bottom: 6px; }
 html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
