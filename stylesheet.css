@@ -1,5 +1,4 @@
 /* Based on Jon Barron's website template: https://github.com/jonbarron/website */
-@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400;1,700&display=swap');
 
 a {
   color: #1772d0;
@@ -18,22 +17,22 @@ th,
 tr,
 p,
 a {
-  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-family: 'Times New Roman', Times, serif;
   font-size: 16px;
 }
 
 strong {
-  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-family: 'Times New Roman', Times, serif;
   font-size: 16px;
 }
 
 heading {
-  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-family: 'Times New Roman', Times, serif;
   font-size: 22px;
 }
 
 name {
-  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-family: 'Times New Roman', Times, serif;
   font-size: 32px;
 }
 
